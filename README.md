@@ -1,37 +1,27 @@
+<div align="center">
+
 # Macroblock
 
-Build useful Windows automations by snapping colorful blocks together—no programming required.
+**Visual block-based desktop automation for Windows without writing code.**
 
-![Macroblock showing a complete visual automation with connected and nested blocks](Demo.png)
+![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-black)
+![Language](https://img.shields.io/badge/Python-3.11%2B-black)
+![License](https://img.shields.io/badge/License-MIT-black)
 
-[![CI](https://github.com/IamOumarIbrahim/macroblock-visual-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/IamOumarIbrahim/macroblock-visual-automation/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4.svg)](https://www.microsoft.com/windows/)
+<img src="Demo.png" alt="Macroblock interface showing connected visual automation blocks" width="800">
 
-[![Download the Macroblock Setup Wizard](https://img.shields.io/badge/Download-Setup%20Wizard-2563EB?style=for-the-badge&logo=windows)](https://github.com/IamOumarIbrahim/macroblock-visual-automation/releases/download/v0.1.0/Macroblock-Setup-0.1.0.exe)  
-**[Download Macroblock Setup Wizard 0.1.0 for Windows (46 MB)](https://github.com/IamOumarIbrahim/macroblock-visual-automation/releases/download/v0.1.0/Macroblock-Setup-0.1.0.exe)**
+</div>
 
-Macroblock is a local visual automation app for Windows 10/11. Place action blocks on the canvas, snap them together, and run your automation. Scripts, coordinates, and typed text remain entirely local on your machine.
+## What it does
 
-## Key Features
+- **Visual block canvas:** Snap colorful action blocks together to build automated mouse, keyboard, and flow control workflows.
+- **Local and private execution:** Keep all scripts, coordinates, and typed text entirely on your local machine.
+- **System triggers and integration:** Launch applications, open web addresses, run inline PowerShell commands, and wait for file events.
+- **Built-in emergency stop:** Hold the Escape key for 0.5 seconds at any time to abort running automations immediately.
 
-- **Mouse & Keyboard:** Move, click, drag, scroll, press keys, hotkeys, and text typing.
-- **Flow Control:** Loops, conditions, fixed/random waits, and variables.
-- **Triggers & System:** Hotkeys, file-wait events, launching apps/URLs, and inline PowerShell blocks.
-- **Fail-Safe:** Hold **Esc for 0.5s** to abort any running automation immediately.
+## Quick start
 
-## Controls & Shortcuts
-
-| Action | Control |
-| :--- | :--- |
-| Move stack / block | Drag **DRAG** handle |
-| Add new block | **ADD BLOCK** button or double-click palette |
-| Duplicate block / selection | **Alt + Click** / Right-click empty canvas |
-| Record keystrokes | Click red record dot, press keys, release |
-| Canvas Pan / Zoom | **Space + Drag** / **Ctrl + Scroll** |
-| Emergency Stop | Hold **Esc for 0.5s** |
-
-## Build from Source
+Run Macroblock from source using Python 3.11 or newer:
 
 ```powershell
 git clone https://github.com/IamOumarIbrahim/macroblock-visual-automation.git
@@ -41,15 +31,34 @@ py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe -m macroblock
 ```
 
-Run tests:
+Run test suite:
+
 ```powershell
 .\.venv\Scripts\python.exe -m pytest
 ```
 
-## Help the project
+## Usage
 
-Did this help you? Please give it a **star**, so more people can find it. Bugs and ideas are welcome in [Issues](https://github.com/IamOumarIbrahim/macroblock-visual-automation/issues).
+Control the visual canvas and block execution using intuitive mouse and keyboard shortcuts.
+
+| Action | Shortcut or Control | Description |
+|---|---|---|
+| Move stack or block | Drag handle | Reposition connected blocks across the canvas |
+| Add new block | Add Block button | Insert blocks from the palette onto the canvas |
+| Duplicate block | Alt + Click | Clone selected blocks and parameters |
+| Record keystrokes | Red record dot | Capture key chords without global hooks |
+| Pan and zoom | Space + Drag / Ctrl + Scroll | Navigate large automation graphs |
+| Emergency stop | Hold Esc for 0.5s | Abort running workflows instantly |
+
+<details>
+<summary>Installation wizard and developer notes</summary>
+
+- **Pre-built installer:** Download the setup wizard from [Releases](https://github.com/IamOumarIbrahim/macroblock-visual-automation/releases).
+- **Saved files:** Workflows are stored locally as versioned `.mbk` files in JavaScript Object Notation (JSON) format.
+- **Permissions:** Macroblock requests administrator permissions on startup to interact reliably with elevated desktop windows.
+
+</details>
 
 ## License
 
-Available under the [MIT License](LICENSE).
+Released under the [MIT License](LICENSE).
