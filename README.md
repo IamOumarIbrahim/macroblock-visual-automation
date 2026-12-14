@@ -14,10 +14,10 @@
 
 ## What it does
 
-- **Visual block canvas:** Snap colorful action blocks together to build automated mouse, keyboard, and flow control workflows.
-- **Local and private execution:** Keep all scripts, coordinates, and typed text entirely on your local machine.
-- **System triggers and integration:** Launch applications, open web addresses, run inline PowerShell commands, and wait for file events.
-- **Built-in emergency stop:** Hold the Escape key for 0.5 seconds at any time to abort running automations immediately.
+- **Visual block canvas:** Snap blocks together for desktop automation.
+- **Local and private execution:** Keep scripts on your machine.
+- **System triggers:** Launch apps, run PowerShell, and watch files.
+- **Emergency stop:** Hold Escape for 0.5 seconds to abort.
 
 ## Quick start
 
